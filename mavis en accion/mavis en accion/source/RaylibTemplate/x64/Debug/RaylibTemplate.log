@@ -1,0 +1,9 @@
+﻿  Sprite.cpp
+C:\Users\maria\OneDrive\Escritorio\Despierta-Mavis-Aprende-a-moverte-en-el-codigo\mavis en accion\mavis en accion\source\Sprite.cpp(58,15): warning C4458: la declaración de 'velocidad' oculta el miembro de clase
+      C:\Users\maria\OneDrive\Escritorio\Despierta-Mavis-Aprende-a-moverte-en-el-codigo\mavis en accion\mavis en accion\source\Sprite.h(12,11):
+      vea la declaración de 'ventana::velocidad'
+  
+  RaylibTemplate.vcxproj -> C:\Users\maria\OneDrive\Escritorio\Despierta-Mavis-Aprende-a-moverte-en-el-codigo\mavis en accion\mavis en accion\source\x64\Debug\RaylibTemplate.exe
+  0 archivo(s) copiado(s)
+  0 archivo(s) copiado(s)
+  0 archivo(s) copiado(s)
